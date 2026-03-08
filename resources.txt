@@ -1,0 +1,13 @@
+Model Used:
+https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct
+
+What is RAG:
+https://aws.amazon.com/what-is/retrieval-augmented-generation/ 
+
+SmolAgents and Agentic RAG:
+https://codemaker2016.medium.com/building-smarter-ai-introduction-to-smolagents-and-agentic-rag-7761e7c7bb84
+https://www.youtube.com/watch?v=_zdpmxpH7S0
+
+Memory Management(context windows):
+https://medium.com/@martinkeywood/memory-management-in-llm-agents-how-i-stopped-my-agents-from-becoming-goldfish-00afc2c5d420
+- so that the model can recall previous conversations

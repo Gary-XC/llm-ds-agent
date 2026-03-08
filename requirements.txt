@@ -1,0 +1,23 @@
+# Core Agent & LLM
+smolagents
+huggingface_hub
+python-dotenv
+litellm
+
+# Data Science Stack
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+plotly
+
+# Web Dashboard
+streamlit
+
+# RAG & Storage
+chromadb
+sentence-transformers
+
+# Secure Execution (Optional but recommended)
+e2b
